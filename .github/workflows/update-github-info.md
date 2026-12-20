@@ -24,6 +24,8 @@ safe-outputs:
     draft: false
     reviewers:
       - mona
+    assignees:
+      - mona
     allowed-files:
       - site/content/github-info.md
 ---
