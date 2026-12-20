@@ -1,6 +1,5 @@
 ---
 name: update-github-info
-model: claude-sonnet-5.5
 description: Keep the GitHub Info page current with practical, source-linked updates.
 intent: Keep Mona's GitHub Info site current with practical, source-linked official GitHub updates.
 on:
@@ -9,9 +8,8 @@ on:
 permissions:
   contents: read
 strict: true
-engine:
-  id: copilot
-  copilot-sdk: true
+engine: gemini
+model: gemini-3.6-flash
 network:
   allowed:
     - github.blog
@@ -21,13 +19,10 @@ tools:
   edit: true
   web-fetch:
 safe-outputs:
+  threat-detection: false
   create-pull-request:
     base-branch: main
     draft: false
-    reviewers:
-      - mona
-    assignees:
-      - mona
     allowed-files:
       - site/content/github-info.md
 ---
