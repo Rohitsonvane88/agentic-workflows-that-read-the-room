@@ -1,5 +1,6 @@
 ---
 name: update-github-info
+model-routing: false
 description: Keep the GitHub Info page current with practical, source-linked updates.
 intent: Keep Mona's GitHub Info site current with practical, source-linked official GitHub updates.
 on:
