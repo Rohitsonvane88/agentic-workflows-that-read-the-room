@@ -9,7 +9,7 @@ permissions:
   contents: read
 strict: true
 engine: gemini
-model: gemini-3.6-flash
+model: gemini-3.5-flash-lite
 network:
   allowed:
     - github.blog
